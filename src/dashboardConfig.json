@@ -1,0 +1,138 @@
+{
+  "slicers": [
+    {
+      "id": "month_slicer",
+      "label": "חודש קליטה",
+      "field": "YearMonth",
+      "table": "A_Dim_Date",
+      "type": "column"
+    },
+    {
+      "id": "police_info_slicer",
+      "label": "האם התקבל מידע מהמשטרה",
+      "field": "Is_Pol_Desc",
+      "table": "A_isufit GufotManagement",
+      "type": "column"
+    }
+  ],
+  "sections": [
+    {
+      "id": "top_row",
+      "title": "",
+      "bgColor": "#e8e8e8",
+      "rows": [
+        {
+          "cubes": [
+            {
+              "id": "transferred_other",
+              "label": "הועבר לגורם אחר",
+              "measure": "#Status_Nituv_Left",
+              "color": "gray",
+              "hasInfoButton": false
+            },
+            {
+              "id": "pre_identified",
+              "label": "טרם זוהו",
+              "measure": "#AL_No_Zihui",
+              "color": "green",
+              "hasInfoButton": true
+            },
+            {
+              "id": "cases_closed",
+              "label": "תיקים שנסגרו",
+              "measure": "#Close",
+              "color": "gray",
+              "hasInfoButton": false
+            }
+          ]
+        },
+        {
+          "cubes": [
+            {
+              "id": "in_process",
+              "label": "בתהליך זיהוי",
+              "measure": "#Status_InProcess",
+              "color": "blue",
+              "hasInfoButton": true
+            },
+            {
+              "id": "intake",
+              "label": "קליטה ורישום",
+              "measure": "#Status_Niklat",
+              "color": "gray",
+              "hasInfoButton": true
+            }
+          ]
+        },
+        {
+          "cubes": [
+            {
+              "id": "move_to_abu_kabir",
+              "label": "בקשות שינוע לאבו כביר",
+              "measure": "#Car_Title_To_AbuCabir",
+              "color": "orange",
+              "hasInfoButton": false
+            },
+            {
+              "id": "patients_waiting_transport",
+              "label": "מחלים ממתינים לשינוע לאבו\"כ",
+              "measure": "#Car_Title_To_AbuCabir_2",
+              "color": "orange",
+              "hasInfoButton": false
+            },
+            {
+              "id": "storage_container",
+              "label": "אחסון במכולה",
+              "measure": "#Titlel_In_Containers",
+              "color": "blue",
+              "hasInfoButton": true
+            }
+          ]
+        },
+        {
+          "cubes": [
+            {
+              "id": "pending_withdrawal_abu",
+              "label": "ממתינים למשיכה מאבו כביר",
+              "measure": "#Mamtin_Lemeshicha_From_AbuCabir",
+              "color": "gray",
+              "hasInfoButton": true
+            },
+            {
+              "id": "in_treatment_abu",
+              "label": "בטיפול באבו כביר",
+              "measure": "#Betipool_AbuCabir",
+              "color": "gray",
+              "hasInfoButton": false
+            }
+          ]
+        },
+        {
+          "cubes": [
+            {
+              "id": "trips_done",
+              "label": "נסיעות שבוצעו",
+              "measure": "#Car_Total",
+              "color": "gray",
+              "hasInfoButton": false
+            },
+            {
+              "id": "trips_active",
+              "label": "נסיעות פעילות",
+              "measure": "#Car_Activ",
+              "color": "gray",
+              "hasInfoButton": false
+            },
+            {
+              "id": "trips_future",
+              "label": "נסיעות עתידיות",
+              "measure": "#Car_Atid",
+              "color": "gray",
+              "hasInfoButton": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

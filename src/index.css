@@ -1,0 +1,286 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Arial, sans-serif;
+  background: #f0f0f0;
+  color: #333;
+  direction: rtl;
+}
+
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 16px;
+  background: #2c3e50;
+  color: white;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.app-header h1 {
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.header-actions button {
+  padding: 6px 14px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.1);
+  color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.header-actions button:hover {
+  background: rgba(255,255,255,0.2);
+}
+
+.data-count {
+  font-size: 0.85rem;
+  opacity: 0.8;
+}
+
+/* Dashboard sections */
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 16px;
+}
+
+.kpi-section {
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.kpi-section-title {
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+.kpi-section-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+/* KPI Cube */
+.kpi-cube {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 100px;
+  padding: 8px 12px;
+  border: 2px solid;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  font-family: inherit;
+  text-align: center;
+}
+
+.kpi-cube:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.kpi-cube:focus-visible {
+  outline: 3px solid #2563eb;
+  outline-offset: 2px;
+}
+
+.kpi-cube-label {
+  font-size: 0.75rem;
+  font-weight: 500;
+  margin-bottom: 4px;
+  line-height: 1.2;
+}
+
+.kpi-cube-count {
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+/* Data Table */
+.data-table-container {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-top: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.data-table-container h3 {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.data-table-scroll {
+  overflow-x: auto;
+}
+
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8rem;
+  direction: ltr;
+  text-align: left;
+}
+
+.data-table th {
+  background: #2c3e50;
+  color: white;
+  padding: 8px 10px;
+  white-space: nowrap;
+  position: sticky;
+  top: 0;
+}
+
+.data-table td {
+  padding: 6px 10px;
+  border-bottom: 1px solid #eee;
+  white-space: nowrap;
+}
+
+.data-table tbody tr:hover {
+  background: #f5f9ff;
+}
+
+.row-count {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: #888;
+  text-align: left;
+}
+
+.no-data {
+  text-align: center;
+  color: #999;
+  padding: 24px;
+}
+
+/* Config Editor */
+.config-editor {
+  margin-top: 16px;
+}
+
+.config-toggle {
+  padding: 8px 16px;
+  background: #34495e;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+.config-toggle:hover {
+  background: #2c3e50;
+}
+
+.config-panel {
+  margin-top: 8px;
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.config-textarea {
+  width: 100%;
+  font-family: 'Consolas', 'Courier New', monospace;
+  font-size: 0.8rem;
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.config-error {
+  color: #e74c3c;
+  font-size: 0.85rem;
+  margin-top: 8px;
+}
+
+.config-apply {
+  margin-top: 8px;
+  padding: 8px 20px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.config-apply:hover {
+  background: #219a52;
+}
+
+/* Data Importer */
+.data-importer {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+.import-row {
+  margin-bottom: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+.import-label {
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.import-textarea {
+  flex: 1;
+  font-family: 'Consolas', monospace;
+  font-size: 0.8rem;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.import-btn {
+  padding: 8px 16px;
+  background: #3498db;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.import-btn:hover {
+  background: #2980b9;
+}
